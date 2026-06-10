@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Pembuat</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+        }
+
+        nav{
+            background:#3e2723;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+        .hero{
+            background:#000000;
+            color:white;
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        .profile{
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        .profile img{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            object-fit:cover;
+            margin-bottom:20px;
+        }
+
+        .profile h2{
+            color:#3e2723;
+            margin-bottom:10px;
+        }
+
+        .profile p{
+            max-width:700px;
+            margin:auto;
+            line-height:1.7;
+        }
+
+        .sosmed{
+            padding:90px;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:100px;
+            
+        }
+
+        .sosmed img{
+            width:100%;
+            height:100px;
+            object-fit: contain;
+            transition:0.3s;
+        }
+
+        .sosmed img:hover{
+            transform:scale(1.03);
+        }
+
+        footer{
+            background:#3e2723;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+        
+    </style>
+</head>
+<body>
+
+
+    <nav>
+        <h2>Kopi Jala</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="pesan.html">Pesan</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+            <a href="gallery.html">Galery</a>
+        </div>
+    </nav>
+
+
+    <div class="hero">
+        <h1>Profile</h1>
+        <p>Pembuat Website Toko Kopi Jala</p>
+    </div>
+
+
+    <div class="profile">
+
+        <img src="image galery/gweh.jpg">
+
+        <h2>Jawsyan Kabir Kanza</h2>
+
+        <p>
+            Halo, saya Jawsyan Kabir Kanza, pembuat website Kopi Jala.
+            Website ini dibuat untuk menghadirkan pengalaman digital modern
+            bagi pelanggan kedai kopi dengan tampilan yang elegan,
+            responsive, dan mudah digunakan di berbagai perangkat.
+
+            Dengan desain yang sederhana namun modern, website ini bertujuan
+            memberikan pengalaman yang nyaman bagi pengunjung untuk melihat
+            menu, melakukan pemesanan, hingga mengenal lebih dekat tentang
+            Kopi Jala. Saya berharap website ini dapat menjadi media yang
+            menarik dan membantu perkembangan bisnis kedai kopi secara digital.
+        </p>
+
+    </div>
+
+    
+    <div class="sosmed">
+        <a href="https://www.instagram.com/jwsyn._?igsh=c3Z0N2M5cnF5Nmlv">
+        <img src="image galery/ig.jpg"></a>
+        <a href="https://open.spotify.com/user/31p5or7q4ahw2yat4cdv44fwbqtq?si=81f36c671b3f403e">
+        <img src="image galery/spotify.jpg"></a>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Kopi Jala</p>
+    </footer>
+
+</body>
+</html>

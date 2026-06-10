@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang - Toko Kopi Jala</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+            color:#333;
+        }
+
+
+        nav{
+            background:#000000;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+
+        .hero{
+            height:100vh;
+            background:url("image\ galery/front.jpeg") center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:50px;
+            background:rgba(0,0,0,0.5);
+            padding:15px 25px;
+            border-radius:10px;
+        }
+
+        
+        .container{
+            padding:50px;
+        }
+
+
+        .section{
+            display:flex;
+            align-items:center;
+            gap:40px;
+            margin-bottom:60px;
+            flex-wrap:wrap;
+        }
+
+        .section img{
+            width:400px;
+            max-width:100%;
+            border-radius:15px;
+            object-fit:cover;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .text{
+            flex:1;
+        }
+
+        .text h2{
+            margin-bottom:15px;
+            color:#3e2723;
+        }
+
+        .text p{
+            line-height:1.8;
+        }
+
+
+        .gallery-title{
+            text-align:center;
+            margin-bottom:30px;
+            color:#3e2723;
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .gallery img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+            border-radius:15px;
+            transition:0.3s;
+        }
+
+        .gallery img:hover{
+            transform:scale(1.03);
+        }
+
+
+        footer{
+            background:#3e2723;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:50px;
+        }
+
+        
+        @media(max-width:768px){
+
+            .section{
+                flex-direction:column;
+            }
+
+            .hero h1{
+                font-size:35px;
+            }
+
+            .container{
+                padding:25px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav>
+
+        <h2>Kopi Jala</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="pesan.html">Pesan</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+            <a href="gallery.html">Galery</a>
+        </div>
+
+    </nav>
+
+
+    <div class="hero">
+        <h1>Tentang Toko Kopi Jala</h1>
+    </div>
+
+    
+    <div class="container">
+
+        <div class="section">
+
+            
+            <img src="image galery/foam.jpeg">
+
+            <div class="text">
+
+
+                <h2>SEJARAH</h2>
+
+                
+                <p>
+                    
+                    Kopi Jala hadir sebagai tempat berkumpul yang nyaman untuk menikmati
+                    secangkir kopi berkualitas dengan suasana hangat dan modern. Berawal
+                    dari kecintaan terhadap kopi lokal, kami ingin menciptakan tempat
+                    sederhana yang mampu memberikan pengalaman santai, nyaman, dan penuh
+                    cerita bagi setiap pelanggan yang datang.</p>
+                    <p>
+                    Dengan konsep cafe modern minimalis, Kopi Jala tidak hanya menjadi
+                    tempat menikmati minuman favorit, tetapi juga ruang untuk bekerja,
+                    berdiskusi, berbagi ide, hingga menghabiskan waktu bersama teman dan
+                    keluarga. Kami percaya bahwa secangkir kopi terbaik akan terasa lebih
+                    berarti ketika dinikmati dalam suasana yang nyaman dan pelayanan yang ramah.
+            </p>
+
+            </div>
+
+        </div>
+
+        
+        <div class="section">
+
+            <div class="text">
+
+                <h2>Visi & Misi</h2>
+
+                <p>
+                    Kopi Jala memiliki visi untuk menjadi tempat favorit bagi para pecinta
+                    kopi dengan menghadirkan cita rasa terbaik, suasana yang nyaman, dan
+                    pelayanan yang hangat bagi setiap pelanggan. Kami berkomitmen untuk
+                    selalu menjaga kualitas minuman dan makanan dengan menggunakan bahan
+                    pilihan yang segar dan berkualitas.
+
+                    Setiap cangkir kopi dibuat dengan penuh perhatian agar menghasilkan
+                    rasa yang konsisten dan memuaskan. Selain itu, kami juga ingin
+                    menciptakan pengalaman yang lebih dari sekadar menikmati kopi,
+                    melainkan menghadirkan tempat yang nyaman untuk bersantai, bekerja,
+                    maupun berkumpul bersama orang terdekat.
+                </p>
+
+            </div>
+
+            
+            <img src="image galery/fotobes.jpeg">
+
+        </div>
+
+        
+        <div class="section">
+
+            
+            <img src="image galery/jokopi.jpg">
+
+            <div class="text">
+
+                <h2>Fun Fact</h2>
+
+                <p>
+                jokowi pernah beli disini
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <h2 class="gallery-title">Gallery Toko Kopi Jala</h2>
+
+        <div class="gallery">
+
+            
+            <img src="image galery/aesthetc.jpeg">
+
+            <img src="image galery/corner.jpeg">
+
+            <img src="image galery/tokokopi.jpg">
+
+            <img src="image galery/notemenu.jpeg">
+        </div>
+
+    </div>
+
+
+    <footer>
+        <p>© 2026 Kopi Jala</p>
+    </footer>
+
+</body>
+</html>

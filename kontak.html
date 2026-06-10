@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Toko Kopi Jala</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+            color:#333;
+        }
+
+        /* NAVBAR */
+        nav{
+            background:#3e2723;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+        /* HERO */
+        .hero{
+            height:40vh;
+            background:url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085") center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            background:rgba(0,0,0,0.5);
+            padding:15px 25px;
+            border-radius:10px;
+            font-size:45px;
+        }
+
+        /* CONTAINER */
+        .container{
+            padding:50px;
+            display:flex;
+            gap:40px;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        /* CONTACT INFO */
+        .contact-info{
+            flex:1;
+            min-width:300px;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-info h2{
+            margin-bottom:20px;
+            color:#3e2723;
+        }
+
+        .contact-info p{
+            margin-bottom:15px;
+            line-height:1.8;
+        }
+
+        /* FORM */
+        .contact-form{
+            flex:1;
+            min-width:300px;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h2{
+            margin-bottom:20px;
+            color:#3e2723;
+        }
+
+        .input-group{
+            margin-bottom:20px;
+        }
+
+        .input-group label{
+            display:block;
+            margin-bottom:8px;
+            font-weight:bold;
+        }
+
+        .input-group input,
+        .input-group textarea{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+        }
+
+        button{
+            width:100%;
+            padding:15px;
+            background:#6d4c41;
+            color:white;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:16px;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#5a3d34;
+        }
+
+        /* MAP */
+        .map{
+            padding:0 50px 50px;
+        }
+
+        .map iframe{
+            width:100%;
+            height:400px;
+            border:none;
+            border-radius:15px;
+        }
+
+        /* FOOTER */
+        footer{
+            background:#3e2723;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px){
+
+            .hero h1{
+                font-size:35px;
+            }
+
+            .container{
+                padding:25px;
+            }
+
+            .map{
+                padding:0 25px 25px;
+            }
+
+        }
+
+    </style>
+</head>
+<body>
+
+
+    <nav>
+
+        <h2>Kopi Jala</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="pesan.html">Pesan</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+            <a href="gallery.html">Galery</a>
+        </div>
+
+    </nav>
+
+
+    <div class="hero">
+        <h1>Hubungi Kami</h1>
+    </div>
+
+
+    <div class="container">
+
+
+        <div class="contact-info">
+
+            <h2>Informasi Kontak</h2>
+
+            <p>
+                Alamat : Jl. Jala No.20, Rengas Pulau, Kec. Medan Marelan, Kota Medan, Sumatera Utara 20244
+            </p>
+
+            <p>
+                Telepon : 087788980525
+            </p>
+
+            <p>
+                Email :Tokokopijala@gmail.com
+            </p>
+
+            <p>
+                Jam Operasional : 10.00 - 23.00 WIB
+            </p>
+
+            <p>
+                Toko Kopi Jala siap memberikan pengalaman terbaik
+                untuk setiap pelanggan dengan suasana nyaman
+                dan pelayanan ramah.
+            </p>
+
+        </div>
+
+
+        <div class="contact-form">
+
+            <h2>Kirim Pesan</h2>
+
+            <form>
+
+                <div class="input-group">
+                    <label>Nama</label>
+                    <input type="text" placeholder="Masukkan nama">
+                </div>
+
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Masukkan email">
+                </div>
+
+                <div class="input-group">
+                    <label>Pesan</label>
+                    <textarea rows="6" placeholder="Tulis pesan..."></textarea>
+                </div>
+
+                <button type="submit">Kirim Pesan</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <div class="map">
+
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.541574447553!2d98.65515177729418!3d3.691186486698191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3031333f85b59593%3A0x5c3b21ba87e822be!2sToko%20Kopi%20Jala!5e0!3m2!1sen!2sus!4v1778653837100!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+        </iframe>
+
+    </div>
+
+
+    <footer>
+        <p>© 2026 Kopi Jala</p>
+    </footer>
+
+</body>
+</html>

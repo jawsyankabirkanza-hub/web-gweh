@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan - Toko Kopi Jala</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+        }
+
+        nav{
+            background:#3e2723;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+        .container{
+            max-width:700px;
+            margin:50px auto;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:30px;
+            color:#3e2723;
+        }
+
+        .input-group{
+            margin-bottom:20px;
+        }
+
+        label{
+            display:block;
+            margin-bottom:8px;
+            font-weight:bold;
+        }
+
+        input, select, textarea{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+        }
+
+        button{
+            width:100%;
+            padding:15px;
+            background:#6d4c41;
+            color:white;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#5a3d34;
+        }
+
+        footer{
+            background:#3e2723;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav>
+        <h2>Kopi Jala</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="pesan.html">Pesan</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+            <a href="gallery.html">Galery</a>
+        </div>
+    </nav>
+
+
+    <div class="container">
+
+        <h1>Pesan Disini :)  </h1>
+
+        <form>
+
+            <div class="input-group">
+                <label>Nama Lengkap</label>
+                <input type="text" placeholder="Masukkan nama">
+            </div>
+
+            <div class="input-group">
+                <label>Nomor WhatsApp</label>
+                <input type="text" placeholder="08xxxxxxxxxx">
+            </div>
+
+            <div class="input-group">
+                <label>Pilih Menu</label>
+
+                <select>
+                    <option>Risteretto</option>
+                    <option>Americano</option>
+                    <option>Coffe Latte</option>
+                    <option>Vanilla Latte</option>
+                    <option>Caramel Latte</option>
+                    <option>Hazelnut Latte</option>
+                    <option>Kopi Susu Jala</option>
+                    <option>Kopi Pisang Jala</option>
+                    <option>Sanger</option>
+                    <option>Taro</option>
+                    <option>Red Velvet</option>
+                    <option>Coklat</option>
+                    <option>Matcha</option>
+                    <option>Honey Tea</option>
+                    <option>Lychee Tea</option>
+                    <option>Ice Apple Tea</option>
+                    <option>Summer Strawberry Tea</option>
+                    <option>Black Jala</option>
+                    <option>Lychee Jala Fusion</option>
+                    <option>Peach Jala Fusion</option>
+                    <option>Pineapple Jala Fusion</option>
+                    <option>Ice Cake Boom</option>
+                    <option>Chocoffe</option>
+                    <option>Mix Platter</option>
+                    <option>Risol Ayam</option>
+                    <option>Risol Mayo</option>
+                    <option>Pisang Goreng</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Jumlah Pesanan</label>
+                <input type="number" placeholder="Jumlah">
+            </div>
+
+            <div class="input-group">
+                <label>Catatan</label>
+                <textarea rows="5" placeholder="Contoh: less sugar"></textarea>
+            </div>
+
+            <button type="submit">Pesan Sekarang</button>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Kopi Jala</p>
+    </footer>
+
+</body>
+</html>
